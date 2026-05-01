@@ -1,0 +1,60 @@
+[20-Nov-2025 06:42:50 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'aviatora_aviator.messages' doesn't exist in /home/aviatora/public_html/message/user_inbox.php:14
+Stack trace:
+#0 /home/aviatora/public_html/message/user_inbox.php(14): mysqli->prepare('SELECT * FROM m...')
+#1 {main}
+  thrown in /home/aviatora/public_html/message/user_inbox.php on line 14
+[20-Nov-2025 06:42:52 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'aviatora_aviator.messages' doesn't exist in /home/aviatora/public_html/message/user_inbox.php:14
+Stack trace:
+#0 /home/aviatora/public_html/message/user_inbox.php(14): mysqli->prepare('SELECT * FROM m...')
+#1 {main}
+  thrown in /home/aviatora/public_html/message/user_inbox.php on line 14
+[20-Nov-2025 06:43:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'aviatora_aviator.messages' doesn't exist in /home/aviatora/public_html/message/user_inbox.php:14
+Stack trace:
+#0 /home/aviatora/public_html/message/user_inbox.php(14): mysqli->prepare('SELECT * FROM m...')
+#1 {main}
+  thrown in /home/aviatora/public_html/message/user_inbox.php on line 14
+[20-Nov-2025 06:44:26 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'aviatora_aviator.messages' doesn't exist in /home/aviatora/public_html/message/user_inbox.php:14
+Stack trace:
+#0 /home/aviatora/public_html/message/user_inbox.php(14): mysqli->prepare('SELECT * FROM m...')
+#1 {main}
+  thrown in /home/aviatora/public_html/message/user_inbox.php on line 14
+[20-Nov-2025 06:44:56 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'aviatora_aviator.messages' doesn't exist in /home/aviatora/public_html/message/user_inbox.php:14
+Stack trace:
+#0 /home/aviatora/public_html/message/user_inbox.php(14): mysqli->prepare('SELECT * FROM m...')
+#1 {main}
+  thrown in /home/aviatora/public_html/message/user_inbox.php on line 14
+[20-Nov-2025 06:45:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'aviatora_aviator.messages' doesn't exist in /home/aviatora/public_html/message/user_inbox.php:14
+Stack trace:
+#0 /home/aviatora/public_html/message/user_inbox.php(14): mysqli->prepare('SELECT * FROM m...')
+#1 {main}
+  thrown in /home/aviatora/public_html/message/user_inbox.php on line 14
+[20-Nov-2025 06:45:02 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'aviatora_aviator.messages' doesn't exist in /home/aviatora/public_html/message/user_inbox.php:14
+Stack trace:
+#0 /home/aviatora/public_html/message/user_inbox.php(14): mysqli->prepare('SELECT * FROM m...')
+#1 {main}
+  thrown in /home/aviatora/public_html/message/user_inbox.php on line 14
+[20-Nov-2025 06:47:23 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'aviatora_aviator.messages' doesn't exist in /home/aviatora/public_html/message/user_inbox.php:14
+Stack trace:
+#0 /home/aviatora/public_html/message/user_inbox.php(14): mysqli->prepare('SELECT * FROM m...')
+#1 {main}
+  thrown in /home/aviatora/public_html/message/user_inbox.php on line 14
+[20-Nov-2025 06:48:12 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'aviatora_aviator.messages' doesn't exist in /home/aviatora/public_html/message/user_inbox.php:14
+Stack trace:
+#0 /home/aviatora/public_html/message/user_inbox.php(14): mysqli->prepare('SELECT * FROM m...')
+#1 {main}
+  thrown in /home/aviatora/public_html/message/user_inbox.php on line 14
+[20-Nov-2025 06:48:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'aviatora_aviator.messages' doesn't exist in /home/aviatora/public_html/message/user_inbox.php:14
+Stack trace:
+#0 /home/aviatora/public_html/message/user_inbox.php(14): mysqli->prepare('SELECT * FROM m...')
+#1 {main}
+  thrown in /home/aviatora/public_html/message/user_inbox.php on line 14
+[20-Nov-2025 06:48:18 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'aviatora_aviator.messages' doesn't exist in /home/aviatora/public_html/message/user_inbox.php:14
+Stack trace:
+#0 /home/aviatora/public_html/message/user_inbox.php(14): mysqli->prepare('SELECT * FROM m...')
+#1 {main}
+  thrown in /home/aviatora/public_html/message/user_inbox.php on line 14
+[20-Nov-2025 06:48:19 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'aviatora_aviator.messages' doesn't exist in /home/aviatora/public_html/message/user_inbox.php:14
+Stack trace:
+#0 /home/aviatora/public_html/message/user_inbox.php(14): mysqli->prepare('SELECT * FROM m...')
+#1 {main}
+  thrown in /home/aviatora/public_html/message/user_inbox.php on line 14

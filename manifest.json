@@ -1,0 +1,23 @@
+{
+  "name": "Aviator App",
+  "short_name": "Aviator",
+  "start_url": "index.php",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000",
+  "description": "দ্রুত এবং নিরাপদ সেরা গেমিং অভিজ্ঞতা",
+  "icons": [
+    {
+      "src": "image/aviator.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "image/aviator.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
